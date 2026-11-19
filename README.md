@@ -200,7 +200,9 @@ output.
 ## Version
 
 `VERSION` is raised with each change of the core; `TvRemote.VERSION` and the first line of each copy
-carry it. The format of the page stays v1: the additions of each version change nothing for a page
+carry it. Each version is tagged (`v0.2.1`…); the copies and `sync.sha256` name the tag and commit
+they come from (`+modified` if the core had uncommitted changes), so that each app tells exactly
+which core it holds. The format of the page stays v1: the additions of each version change nothing for a page
 or an app made for an earlier one (see [FORMAT.md](FORMAT.md)). Deprecated since 0.2.1, still
 compiling: the strings `ACCESS_OPEN` / `ACCESS_TOKEN` and `Item.CHECK_*` (use `TvRemote.Access` and
 `Item.Check`), and `Screen.tab()` (tabs come from `AppInfo.tab()`).
